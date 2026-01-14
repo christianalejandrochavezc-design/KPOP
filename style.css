@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin: 30px 0;
+}
+
+.albums {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.album {
+    background: #1c1c1c;
+    padding: 15px;
+    border-radius: 15px;
+    width: 250px;
+    box-shadow: 0 0 15px rgba(255, 0, 150, 0.4);
+}
+
+.album img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.album h3 {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
